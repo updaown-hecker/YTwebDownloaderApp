@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YT Downloader</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>YT Downloader</h2>
+    </div>
+
+    <div class="section">
+      <label>Current Video</label>
+      <div id="urlDisplay" class="url-box">
+        Loading...
+      </div>
+    </div>
+
+    <div class="section">
+      <label for="qualitySelect">Quality</label>
+      <select id="qualitySelect">
+        <option value="best">Best available</option>
+        <option value="2160p">2160p (4K)</option>
+        <option value="1440p">1440p (QHD)</option>
+        <option value="1080p" selected>1080p (Full HD)</option>
+        <option value="720p">720p (HD)</option>
+        <option value="480p">480p (SD)</option>
+        <option value="mp3">Audio only (MP3)</option>
+      </select>
+    </div>
+
+    <button id="downloadBtn" class="btn-primary" disabled>Download Video</button>
+
+    <div id="statusMessage" class="status"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
